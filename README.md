@@ -1,4 +1,4 @@
-## Olá, eu sou o Cayo 👋
+## Olá, eu sou o Cayo José César Santos Cortes 👋
 
 Sou **técnico de informática certificado Samsung** e estudante de **Ciência da
 Computação** na UNA, em Uberlândia/MG. Desde 2023 diagnostico e conserto
